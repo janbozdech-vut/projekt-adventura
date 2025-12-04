@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/VUT/Pocitace-a-programovani/Adventura-projekt/out/build/x64-debug/Adventura-projekt/CMakeFiles/Adventura-projekt.dir/embed.manifest"

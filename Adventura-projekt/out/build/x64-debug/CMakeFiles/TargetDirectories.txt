@@ -1,0 +1,5 @@
+C:/VUT/Pocitace-a-programovani/Adventura-projekt/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/VUT/Pocitace-a-programovani/Adventura-projekt/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/VUT/Pocitace-a-programovani/Adventura-projekt/out/build/x64-debug/Adventura-projekt/CMakeFiles/Adventura-projekt.dir
+C:/VUT/Pocitace-a-programovani/Adventura-projekt/out/build/x64-debug/Adventura-projekt/CMakeFiles/edit_cache.dir
+C:/VUT/Pocitace-a-programovani/Adventura-projekt/out/build/x64-debug/Adventura-projekt/CMakeFiles/rebuild_cache.dir
